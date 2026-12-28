@@ -1,1 +1,1 @@
-this a smaple file
+this a sample file
