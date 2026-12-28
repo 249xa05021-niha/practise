@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Portfolio</title>
+    <style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #10101d;
+    color: white;
+}
+
+.home {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(135deg, #10101d, #29204b);
+}
+
+.home h1 {
+    font-size: 60px;
+    color: #b69cff;
+    margin-bottom: 15px;
+}
+
+.home h2 {
+    color: #ffffff;
+    margin-bottom: 15px;
+}
+
+.home p {
+    color: #bbbbbb;
+    margin-bottom: 25px;
+}
+
+button {
+    background: #8957e5;
+    color: white;
+    border: none;
+    padding: 14px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background: #a47aff;
+    transform: scale(1.05);
+}
+
+
+.menu {
+    min-height: 100vh;
+    padding: 50px 20px;
+    text-align: center;
+    display: none;
+}
+
+.menu h1 {
+    color: #b69cff;
+    margin-bottom: 15px;
+    text-align:center;
+}
+
+.menu > p {
+    margin: 15px;
+    text-align:center;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    max-width: 850px;
+    margin: 40px auto;
+}
+
+.card {
+    background: #211d35;
+    padding: 35px 20px;
+    border-radius: 12px;
+    cursor: pointer;
+    border: 1px solid #49366e;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    background: #352653;
+}
+
+.card h2 {
+    color: #c4aaff;
+    margin-bottom: 10px;
+}
+
+
+.details {
+    display: none;
+    min-height: 100vh;
+    padding: 40px;
+    text-align: center;
+}
+
+#content {
+    margin: 50px auto;
+    max-width: 700px;
+    line-height: 2;
+}
+
+#content h1 {
+    color: #b69cff;
+    margin-bottom: 20px;
+}
+
+@media (max-width: 600px) {
+
+    .home h1 {
+        font-size: 40px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .details {
+        padding: 20px;
+    }
+
+}
+</style>
+</head>
+<body>
+    <section id="home" class="home">
+    <h2>WELCOME TO MY PORTFOLIO</h2>
+    <h1>HI,I'M NIHARIKA</h1>
+    <h3>CSE STUDENT</h3>
+    <button onclick="showPortfolio()">Explore My Portfolio</button>
+    </section>
+    <section id="menu">
+        <h1>Explore My Journey</h1>
+        <p>
+            Discover more about me
+        </p>
+        <div class="cards">
+            <div class="card" onclick="showPage('about')">
+                <h2>About</h2>
+            </div>
+            <div class="card" onclick="showPage('projects')">
+                 <h2>Projects</h2>
+            </div>
+            <div class="card" onclick="showPage('education')">
+                <h2>Education</h2>
+            </div>
+            <div class="card" onclick="showPage('personal')">
+                Personal Details
+            </div>
+            <div class="card" onclick="showPage('achievements')">
+                Achievements
+            </div>
+        </div>
+        <p>Contact:niharika@gmail.com</p>
+    </section>
+    <section id="details">
+        <button onclick="goBack()">Back</button>
+        <div id="content"></div>
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>

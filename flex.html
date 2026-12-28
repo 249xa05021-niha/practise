@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Flexbox Creation</title>
+  <style>
+    body{
+      background-color:black;
+    }
+    .container
+    {
+     display:flex;
+     gap:15px;
+     justify-content:flex-start;
+     flex-direction:row;
+     flex-wrap: wrap;
+     }
+     .box
+     {
+      display:flex;
+      justify-content: center;
+      padding:0;
+      width:150px;
+      align-items:center;
+      background-color: antiquewhite;
+     }
+    .box img {
+      width: 150px;
+      height: 220px;
+      object-fit: cover;
+      border-radius: 8px;
+     }
+    </style>
+</head>
+<body>
+   <h3>Languages</h3>
+   <div class="container">
+     <div class="box">TELUGU</div>
+     <div class="box">ENGLISH</div>
+     <div class="box">HINDI</div>
+     <div class="box">KANADA</div>
+     <div class="box">TAMIL</div>
+     <div class="box">MALAYALAM</div>
+   </div>
+   <h2>Telugu Movies</h2>
+   <div class="container">
+     <div class="box"><img src="gkaram"></div>
+     <div class="box"><img src="comrade"></div>
+     <div class="box"><img src="salaar"></div>
+     <div class="box"><img src="irumudi"></div>
+     <div class="box"><img src="hidad"></div>
+     <div class="box"><img src="luckybhaskar"></div>
+   </div>
+    <br>
+    <h2>TAMIL MOVIES</h2>
+    <div class="container">
+        <div class="box"><img src="a"></div>
+        <div class="box"><img src="b"></div>
+        <div class="box"><img src="c"></div>
+        <div class="box"><img src="d"></div>
+        <div class="box"><img src="e"></div>
+        <div class="box"><img src="f"></div>
+    </div>
+</body>
+</html>
